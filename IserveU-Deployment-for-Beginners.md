@@ -221,6 +221,7 @@ Click “Create a new schema in the connected server” and name it iserveu
 Migrate the database
 
 	$ php artisan migrate
+	$ php artisan db:seed
 
 Run gulp
 
@@ -228,4 +229,4 @@ Run gulp
 
 Gulp should correctly compile all css and other dependencies, and you will see notifications from Laravel appear in the top right corner of the screen.
 
-**If iserveu.local is now displaying a login screen in your web browser, you’ve done everything correctly. Remember to google error codes found in your error.log in /var/log/apache2**
+**If iserveu.local is now displaying a login screen in your web browser, you’ve done everything correctly. Remember to google error codes found in your error.log in /var/log/apache2 if anything goes wrong.**
