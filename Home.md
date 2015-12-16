@@ -1,4 +1,3 @@
 Welcome to the IserveU wiki!
 
-Run Test: php codecept.phar run
-***
+[Installation Guide](https://github.com/IserveU/IserveU/wiki/IserveU-Deployment-for-Beginners)
