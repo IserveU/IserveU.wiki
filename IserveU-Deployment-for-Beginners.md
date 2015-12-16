@@ -32,21 +32,23 @@ Update apt-get
 
 	$ sudo apt-get update
 
-Create a github account
+[Create a Github Account](https://github.com/join)
+
+Install git on you system
 
 	$ sudo apt-get install git
 
-Configure github 
+Configure your install of git
 https://help.github.com/articles/set-up-git/
 
 Create SSH keys and add them to your github account 
 https://help.github.com/articles/generating-ssh-keys/
 
-Make sure your terminal is currently situated in your home directory
+Make sure your terminal window is currently working from your home directory
 
 	$ cd ~
 
-Using git, clone the latest version of IserveU down 
+Using git, clone the latest version of IserveU to your machine
 
 	$ git clone https://www.github.com/IserveU/IserveU
 
