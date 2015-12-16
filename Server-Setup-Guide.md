@@ -1,5 +1,4 @@
-
-**Before you get started, you may want to learn a bit more about the tools we'll be using to get IserveU to work:**
+This guide tells you how to setup a machine so you are ready for IserveU.  Before you get started, you may want to learn a bit more about the tools we'll be using:
 
 [Virtual Machines](http://www.howtogeek.com/196060/beginner-geek-how-to-create-and-use-virtual-machines/)
 
