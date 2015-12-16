@@ -1,3 +1,5 @@
+Make sure you have [Setup Your Server](https://github.com/IserveU/IserveU/wiki/Server-Setup-Guide) so it is ready to host IserveU 
+
 	$ git clone https://www.github.com/IserveU/IserveU
 
 Install laravel 
