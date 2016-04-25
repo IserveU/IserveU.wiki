@@ -11,16 +11,16 @@ Install IserveU (You will have to generate an OAuth token, just follow the instr
 
 Install bower
 
-	$ sudo npm install --global bower
+	$ sudo npm install --global bower 
 	$ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
 Install node-sass
 
-	$ sudo npm install node-sass
+	$ sudo npm install node-sass (if running homestead on windows add --no-bin-links)
 
 Install gulp-sass
 
-	$ sudo npm install gulp-sass
+	$ sudo npm install gulp-sass (if running homestead on windows add --no-bin-links)
 
 **You should now have all necessary installed software to begin deploying your local IserveU server**
 
