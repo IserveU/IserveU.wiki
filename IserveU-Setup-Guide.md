@@ -84,7 +84,7 @@ Navigate to your IserveU root directory
 Run these commands (It will take a while, as composer, bower and gulp need to download and install their dependencies)
 
 	$ composer install
-	$ sudo npm install
+	$ sudo npm install  (if running homestead on a windows machine add --no-bin-links)
 	$ bower install
 
 **We're now going to set up your local IserveU database**
