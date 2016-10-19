@@ -6,7 +6,7 @@
 * [[Setting up the Front End]]
 * [[Daily Routine]]
 
-** Manual**
+**Manual**
 * [[The API]]
 * [[AngularJS]]
 * [[CSS/SASS]]
