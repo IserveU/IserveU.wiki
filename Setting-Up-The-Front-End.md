@@ -43,23 +43,11 @@ We've found that node's modules can be quite resource intensive and has a hard t
 Now, simply run
 
 ```
-npm run integrate-angular2
+gulp --vendor
 ```
- And that should set you up nicely.
 
 ## Problems With Front End Scripts
 
-This script runs a few commands in order:
-```
-npm install
-jspm init --yes
-npm run folder-fix
-bower install
-gulp
-tsc
-```
-
-So if you encounter an error try running each in order until you find the one giving you an error
 
 ### Node SASS Error
 
