@@ -7,18 +7,18 @@ Once you have sshed into your vagrant machine in the command line, get into your
 ```
 $ composer install
 ```
-![](https://github.com/vergecommunications/verge/wiki/images/composer-install.png)
+![](https://github.com/iserveu/iserveu/wiki/images/composer-install.png)
 
 ## Setup .env Variables
 
 Copy the file .env.example to .env and edit it with any server settings that you change in the next few steps. The defaults work but do things like use Paige's testing stripe account and mailtrap server. If you want to test these things yourself you'll want to change them one day.
 
-![](https://github.com/vergecommunications/verge/wiki/images/envfile.png)
+![](https://github.com/iserveu/iserveu/wiki/images/envfile.png)
 
 
 ## Database
 
-In the previous step you can see that we created a verge database in the homestead.yaml file. You can make sure that it's there by typing this into your command line (while ssh'd onto vagrant):
+In the previous step you can see that we created a iserveu database in the homestead.yaml file. You can make sure that it's there by typing this into your command line (while ssh'd onto vagrant):
 
 ```
 $ mysql -uhomestead -p
@@ -33,7 +33,7 @@ mysql> show databases;
 | Database           |
 +--------------------+
 | information_schema |
-| verge              |
+| iserveu              |
 | mysql              |
 | performance_schema |
 +--------------------+
@@ -54,7 +54,7 @@ Password: secret
 
 Here is another setup in using SQLyog (My client of choice) without SSH keys.
 
-![](https://github.com/vergecommunications/verge/wiki/images/dbms.png)
+![](https://github.com/iserveu/iserveu/wiki/images/dbms.png)
 
 
 ## Initialization
@@ -65,7 +65,7 @@ Once this is done, run the initialization script with the following code in your
 $ php artisan setup:initialize
 ```
 
-![](https://github.com/vergecommunications/verge/wiki/images/initialize.png)
+![](https://github.com/iserveu/iserveu/wiki/images/initialize.png)
 
 Often when working with the site you'll lose the default settings or admin user. You can run this command to overwrite them. If you just want to set the default settings that you haven't defined yourself you can use.
 

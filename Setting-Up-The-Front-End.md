@@ -20,7 +20,7 @@ The flag "--no-bin-links" is required if your node_modules file is ultimately in
 
 Due to Node sucking a lot of people find issues at this point, especially if your node install is hosted on a Windows machine. "Warnings" are common all the time but sometimes you will get an error like the following.
 
-![](https://github.com/vergecommunications/verge/wiki/images/rename-not-permitted.png)
+![](https://github.com/iserveu/iserveu/wiki/images/rename-not-permitted.png)
 
 ### Cache Clear
 
@@ -34,7 +34,7 @@ Additionally you can try to delete everything inside the node_modules directory 
 
 ### Run NPM Install Outside The VM
 
-![](https://github.com/vergecommunications/verge/wiki/images/node-windows.png)
+![](https://github.com/iserveu/iserveu/wiki/images/node-windows.png)
 
 We've found that node's modules can be quite resource intensive and has a hard time installing modules. You can [install it](http://blog.teamtreehouse.com/install-node-js-npm-windows) and run npm install command outside of the virtual machine. Once you have done the NPM install you can return to working inside the virtual machine.
 
@@ -65,11 +65,11 @@ So if you encounter an error try running each in order until you find the one gi
 
 You may run into a `node-sass` error on the gulp stage of the script. 
 
-![](https://github.com/vergecommunications/verge/wiki/images/node-sass.png)
+![](https://github.com/iserveu/iserveu/wiki/images/node-sass.png)
 
 To fix this run the recommended command `npm rebuild node-sass --no-bin-links` and it should fix your problem. Otherwise you can update your package.json from the master branch and delete your node_modules, and re-run `npm run integrate-angular2`.
 
-![](https://github.com/vergecommunications/verge/wiki/images/node-sass-fix.png)
+![](https://github.com/iserveu/iserveu/wiki/images/node-sass-fix.png)
 
 
 ### Gulp Hanging

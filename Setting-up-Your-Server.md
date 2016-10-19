@@ -1,4 +1,4 @@
-These instructions cover how to setup your local environment so it is able to handle a verge install and workflow.
+These instructions cover how to setup your local environment so it is able to handle a iserveu install and workflow.
 
 ## Get A Terminal and Git
 
@@ -18,23 +18,23 @@ You have to use SSH keys if you're going to program professionally, typing in pa
 Use your SSH key add it to your [git hub account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/) then navigate to the directory that you want to put your copy of the in, and run
 
 ```
-git clone git@github.com:vergecommunications/verge.git
+git clone git@github.com:iserveu/iserveu.git
 
 ```
 
 If it asks you for your github password when you run this command your ssh keys still aren't working, and you need to get that sorted out. There are [helpful resources](https://help.github.com/articles/generating-an-ssh-key/)helpful resources here.
 
-![](https://github.com/vergecommunications/verge/wiki/images/documentroot.png)
+![](https://github.com/iserveu/iserveu/wiki/images/documentroot.png)
 
-It is a good idea to try keeping your installs close to your root directory to avoid issues with NPM creating deep directory structures on Windows machines in the examples below we're installing verge at /www/verge. 
+It is a good idea to try keeping your installs close to your root directory to avoid issues with NPM creating deep directory structures on Windows machines in the examples below we're installing iserveu at /www/iserveu. 
 
 ## Homestead Setup
 
 Follow the [official documentation](http://laravel.com/docs/5.2/homestead) to get Homestead running on your local computer. 
 
-![](https://github.com/vergecommunications/verge/wiki/images/homestead-clone.png)
+![](https://github.com/iserveu/iserveu/wiki/images/homestead-clone.png)
 
-The homestead install will use a file called homestead.yaml to provision the machine, here is an example YAML file used for getting Verge running when verge was installed on a windows computer. Note the use of the SSH keys, we are copying them to the Vagrant machine so that when you are inside it you can still use them to connect to other computers.
+The homestead install will use a file called homestead.yaml to provision the machine, here is an example YAML file used for getting iserveu running when iserveu was installed on a windows computer. Note the use of the SSH keys, we are copying them to the Vagrant machine so that when you are inside it you can still use them to connect to other computers.
 
 ```
 ip: "192.168.69.2"
@@ -52,25 +52,25 @@ folders:
       to: /home/vagrant/Code
 
 sites:
-    - map: verge.local
-      to: /home/vagrant/Code/verge/public
+    - map: iserveu.local
+      to: /home/vagrant/Code/iserveu/public
       schedule: true
 
 databases:
-    - verge
+    - iserveu
 ```
 
-![](https://github.com/vergecommunications/verge/wiki/images/vagrant-box-add.png)
+![](https://github.com/iserveu/iserveu/wiki/images/vagrant-box-add.png)
 
 Provision your machine with the code ('vagrant up') and ssh into your machine with (`vagrant ssh`) to get started. Don't forget to follow the whole set of insturctions carefully, remember to add the url to your hosts file.
 
-![](https://github.com/vergecommunications/verge/wiki/images/hosts.png)
+![](https://github.com/iserveu/iserveu/wiki/images/hosts.png)
 
 
 # Check URL
 
-If you go to home `http://verge.local` you should now find a blank page or some rendering error which tells you you're on the right track. 
+If you go to home `http://iserveu.local` you should now find a blank page or some rendering error which tells you you're on the right track. 
 
 It should not look like the screen below:
 
-![](https://github.com/vergecommunications/verge/wiki/images/name_not_resolved.png)
+![](https://github.com/iserveu/iserveu/wiki/images/name_not_resolved.png)
