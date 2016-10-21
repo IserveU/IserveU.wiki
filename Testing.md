@@ -96,7 +96,7 @@ Run steps in "Usually Works"
 * install protractor globally on your vagrant `$ npm install -g protractor`
 
 ## Install Java
-* `sudo apt-get install openjdk-9-jre-headless`
+* `sudo apt-get install openjdk-8-jre-headless`
 
 ## Installing Chrome on your vagrant
 * add the ppa key `$ wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add - `
