@@ -99,6 +99,7 @@ Run steps in "Usually Works"
 * `sudo apt-get install openjdk-9-jre-headless` (9 Requires Ubuntu 16.04 +)
 
 ## Update Webdriver
+This pulls in dependencies for protractor that you may not have (selenium)
 * `sudo webdriver-manager update`
 
 ## Installing Chrome on your vagrant
