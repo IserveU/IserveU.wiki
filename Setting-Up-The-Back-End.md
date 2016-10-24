@@ -15,6 +15,24 @@ Copy the file .env.example to .env and edit it with any server settings that you
 
 ![](https://github.com/iserveu/iserveu/wiki/images/envfile.png)
 
+## SMTP
+
+The easiest way to setup SMTP is using [mailtrap.io](https://mailtrap.io/). To do so, create an account and once you're on the inboxes page open up the default inbox to find your credentials.
+
+![](http://a.maro.xyz/SFTH7CN.png)
+![](http://a.maro.xyz/KDR8Zwc.png)
+
+Once you have found your `username` and `password`, just put them in their respective place inside the `.env` file as noted bellow.
+
+```
+MAIL_DRIVER=smtp
+MAIL_HOST=mailtrap.io
+MAIL_PORT=25
+MAIL_USERNAME=MAILGUN_USERNAME
+MAIL_PASSWORD=MAILGUN_PASSWORD
+MAIL_FROM_ADDRESS=no.reply@iserveu.local
+MAIL_FROM_NAME="My IserveU Install"
+```
 
 ## Database
 
