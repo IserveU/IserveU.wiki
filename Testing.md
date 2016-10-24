@@ -4,7 +4,7 @@ Testing is important when you're working with this many people on a project beca
 
 #Dummy Data
 
-For basic testing you can add dummy data during testing. 4 types of users are created for the 4 different user roles:
+For basic testing you can add dummy data during testing. At least one of each status of motion are added as well as a users for the 4 different user roles:
 
 - user@iserveu.ca
 - citizen@iserveu.ca
