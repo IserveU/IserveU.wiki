@@ -2,6 +2,17 @@
 
 Testing is important when you're working with this many people on a project because it saves them the time of thinking that they are at fault for a bug that is actually yours. Pushing up code with accidental bugs is going to happen, but pushing up code that you know has bugs is a shitty thing to do.
 
+#Dummy Data
+
+For basic testing you can add dummy data during testing. 4 types of users are created for the 4 different user roles:
+
+- user@iserveu.ca
+- citizen@iserveu.ca
+- admin@iserveu.ca
+- representative@iserveu.ca
+
+Each with the password abcd1234
+
 # Back End Specific
 
 ## Migrations
