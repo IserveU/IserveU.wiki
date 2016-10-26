@@ -28,9 +28,27 @@ If it asks you for your github password when you run this command your ssh keys 
 
 It is a good idea to try keeping your installs close to your root directory to avoid issues with NPM creating deep directory structures on Windows machines in the examples below we're installing iserveu at /www/iserveu. 
 
-## Homestead Setup
+## Server Software Setup
 
-Follow the [official documentation](http://laravel.com/docs/5.2/homestead) to get Homestead running on your local computer. 
+You can either run IserveU on your own install or install Laravel Homestead (A vagrant box).
+
+### Own Software Route
+
+Ensure you have:
+
+- Ubuntu 16.04
+- Git
+- PHP 7.0
+- Nginx
+- MySQL/MariaDB/Postgres
+- Composer
+- Node (With PM2, Bower, Grunt, and Gulp)
+- Redis
+
+
+### Homestead Route
+
+Follow the [official documentation](http://laravel.com/docs/5.3/homestead) to get Homestead running on your local computer. 
 
 ![](https://github.com/iserveu/iserveu/wiki/images/homestead-clone.png)
 
