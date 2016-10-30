@@ -55,7 +55,7 @@ You may run into a `node-sass` error on the gulp stage of the script.
 
 ![](https://github.com/iserveu/iserveu/wiki/images/node-sass.png)
 
-To fix this run the recommended command `npm rebuild node-sass --no-bin-links` and it should fix your problem. Otherwise you can update your package.json from the master branch and delete your node_modules, and re-run `npm run integrate-angular2`.
+To fix this run the recommended command `npm rebuild node-sass --no-bin-links` and it should fix your problem. Otherwise you can update your package.json from the master branch and delete your node_modules, and re-run `npm install`.
 
 ![](https://github.com/iserveu/iserveu/wiki/images/node-sass-fix.png)
 
