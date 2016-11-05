@@ -9,6 +9,27 @@ $ composer install
 ```
 ![](https://github.com/iserveu/iserveu/wiki/images/composer-install.png)
 
+## Setup Folder Permissions
+
+Ensure you have given the server write permissions on the storage directory:
+```
+sudo chmod 775 storage -R
+```
+
+
+Folder permissions can be a bit tricky because when you run things from the command line it defaults to your user permissions but nginx uses the www-data group. The easiest way to fix this on you development server is to use ACL and groups.
+
+First add your user to the www-data grouop
+```
+sudo useradd yourusername -g www-data
+```
+
+Then add acl to the storage directory
+```
+sudo setfacl -Rdm g:www-data:rx storage
+
+```
+
 ## Setup .env Variables
 
 Copy the file .env.example to .env and edit it with any server settings that you change in the next few steps. The defaults work but do things like use Paige's testing stripe account and mailtrap server. If you want to test these things yourself you'll want to change them one day.
