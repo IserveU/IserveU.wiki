@@ -20,4 +20,11 @@ This pulls down the latest verion, installs any of the latest packages required 
 
 Even if you're a backend developer you will often need to see the way the UI is interacting with your API so make sure you run these any time you're working on component with a front end person.
 
-In your CLI, you can run `gulp watch`, which will watch your SASS, html, and Angular 1 JS builds. Your files will be watched for any changes and be compiled into the `/public` directory.
+```
+$ git pull
+$ yarn
+$ bower install
+$ php artisan setup:defaults
+```
+
+In your CLI, you can run `gulp watch`, which will watch your SASS, html, and Angular builds. Your files will be watched for any changes and be compiled into the `/public` directory.
