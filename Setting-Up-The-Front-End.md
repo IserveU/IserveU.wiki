@@ -1,11 +1,14 @@
 # Install Node Project Modules
 
-Let's set up the Javascript dependencies on our local environment. Node and its packages are used to do small amounts of server side stuff and a lot of front end stuff. To get npm to fill the directory "node_modules" with all these script dependencies can be a pain. Although vagrant creates a virtual machine for us that runs windows, our shared folder with our source code sits on our host machine and kind of ruins everything.
+Let's set up the Javascript dependencies on our local environment. Node and its packages are used to do small amounts of server side stuff and a lot of front end stuff. To get npm to fill the directory "node_modules" with all these script dependencies can be a pain.
 
 ## Mac/Linux Host
 
+On mac/linux we use a tool called yarn which is a smarter package manager.
+
 ```
-$ npm install
+$ sudo npm install yarn -g
+$ yarn
 ```
 
 ## On Windows Host
