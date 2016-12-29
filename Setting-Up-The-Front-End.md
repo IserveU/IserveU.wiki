@@ -46,7 +46,7 @@ We've found that node's modules can be quite resource intensive and has a hard t
 Now, simply run
 
 ```
-gulp --vendor
+$ gulp
 ```
 
 ## Problems With Front End Scripts
