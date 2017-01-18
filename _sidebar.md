@@ -11,6 +11,7 @@
 * [[AngularJS]]
 * [[CSS/SASS]]
 * [[Testing]]
+* [[IserveU Launch Checklist]]
 * [[Contributing]]
 
 **Notes**
