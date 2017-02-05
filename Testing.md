@@ -105,9 +105,15 @@ Run steps in "Usually Works"
 * copy `protractor.config.js.exmple` to `protractor.config.js`
 * open `protractor.config.js` and change the `baseUrl` value to your local testing url
 * install protractor globally on your vagrant `$ npm install -g protractor`
+* install the [latest version of node](https://nodejs.org/en/download/current/) it needs to be 7+
 
 ## Install Java
+
+On Linux
 * `sudo apt-get install openjdk-9-jre-headless` (9 Requires Ubuntu 16.04 +)
+
+On Mac
+[Java SDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 ## Update Webdriver
 This pulls in dependencies for protractor that you may not have (selenium)
