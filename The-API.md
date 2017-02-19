@@ -1,6 +1,6 @@
 The API is built using Laravel and restful principals. Check the [Laravel Documentation](https://laravel.com/docs/master/controllers#resource-controllers) to find out how they are implemented. 
 
-# JSON Structure
+# Response Variables
 
 When you get a response from the server on a route it will look like this:
 ```
@@ -15,12 +15,19 @@ When you get a response from the server on a route it will look like this:
       'text':'Woah',         // Comment text 
       '_rank':22             // A generated read only value (starting with _ underscore)
    },
-   '_voteDates':{            // A generated read only value. It might look like a relation and have to do with a relation but it's not.
+   '_vote_dates':{            // A generated read only value. It might look like a relation and have to do with a relation but it's not. We are moving all responses to snake case but some are still camel case.
       '2018-2-1','2019-3-1'  
    }
   }
 }
 ```
+
+# Request Variables
+
+When you send a request you will have to make sure you submit valid variables. Check the /app/Http/Requests folder to see what variables the controller you're trying to access will accept. Generally if you have the right permissions you can send back to the API updates to regular fields (like first_name, last_name) but you will not be able to update related elements or _generated_variables on this api end point.
+
+**The Bouncer** We have a tool called "the bouncer" which triggers a 400 response when you submit values the API can't do anything with (typos, poorly sanitized data etc). When developing it's a good idea to just keep it on in your .env file or your code will fail tests when it's run on our CI server.
+
 
 # Routes
 
