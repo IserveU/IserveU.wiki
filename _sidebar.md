@@ -10,7 +10,6 @@
 * [[The API]]
 * [[Testing]]
 * [[IserveU Launch Checklist]]
-* [[Contributing]]
 
 **Notes**
 * [[Roadmap]]
