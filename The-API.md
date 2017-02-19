@@ -5,16 +5,17 @@ The API is built using Laravel and restful principals. Check the [Laravel Docume
 When you get a response from the server on a route it will look like this:
 ```
 {
-   'id:1,                    // The unique database key (integer)
+   'id:1,                    // The unique database key (integer) all records have these even if they're not returned
    'slug:'bob_stevens',      // The unique slug we recommend using to access records stored in the database
    'first_name':'Bob',       // A normal variable in the database (snake case)
    'last_name':'Stevens',    // A normal variable in the database (snake case)
+   '_name':"Bob Stevens",    // A generated read only value (starting with _ underscore) you can't set these directly
    'comments':{              // A related table
       'id':'1',  
       'text':'Woah',         // Comment text 
       '_rank':22             // A generated read only value (starting with _ underscore)
    },
-   '_voteDates':{            // A generated read only value. It might look like a relation but it's not.
+   '_voteDates':{            // A generated read only value. It might look like a relation and have to do with a relation but it's not.
       '2018-2-1','2019-3-1'  
    }
   }
