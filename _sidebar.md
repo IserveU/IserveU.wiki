@@ -6,9 +6,8 @@
 * [[Setting up the Front End]]
 * [[Daily Routine]]
 
-**Manual**
+**Developers Manual**
 * [[The API]]
-* [[CSS/SASS]]
 * [[Testing]]
 * [[IserveU Launch Checklist]]
 * [[Contributing]]
