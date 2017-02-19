@@ -18,7 +18,6 @@ Use your SSH key add it to your [git hub account](https://help.github.com/articl
 
 ```
 git clone git@github.com:iserveu/iserveu.git
-
 ```
 
 If it asks you for your github password when you run this command your ssh keys still aren't working, and you need to get that sorted out. There are [helpful resources](https://help.github.com/articles/generating-an-ssh-key/)helpful resources here.
