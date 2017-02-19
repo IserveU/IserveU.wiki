@@ -8,7 +8,6 @@
 
 **Manual**
 * [[The API]]
-* [[AngularJS]]
 * [[CSS/SASS]]
 * [[Testing]]
 * [[IserveU Launch Checklist]]
