@@ -2,16 +2,15 @@ These instructions cover how to setup your local environment so it is able to ha
 
 ## Get A Terminal and Git
 
-Luckily for mac/linux users they have a nice terminal built into their operating system, windows users do not though. For windows users installing git from [The Git Website | https://git-scm.com/downloads] then [follow the instructions](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) will give you both the git software and a nice terminal to use when you install the full package.
+Mac/linux users have a nice terminal built into their operating system, windows users do not though. For windows users installing git from [The Git Website | https://git-scm.com/downloads] then [follow the instructions](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) will give you both the git software and a nice terminal to use when you install the full package.
 
 Mac and linux users can just (Follow these instructions)[https://git-scm.com/book/en/v2/Getting-Started-Installing-Git]
 
 ## SSH Keys
 
-You have to use SSH keys if you're going to program professionally, typing in passwords 100 times a day is not sustainable or seccure. SSH keys are also required to connect to the remote server and github, so there isn't really any way to get around them.
+You have to use SSH keys if you're going to program professionally, typing in passwords 100 times a day is not sustainable or secure. SSH keys are also required to connect to the remote server and github, so there isn't really any way to get around them.
 
-(Generate an SSH key pair)[https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/] and place them in your home directory in a folder called .ssh (This is the convention)
-
+(Generate a SSH key pair)[https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/] and place them in your home directory in a folder called .ssh (This is the convention)
 
 ## Git Clone
 
@@ -30,25 +29,25 @@ It is a good idea to try keeping your installs close to your root directory to a
 
 ## Server Software Setup
 
-You can either run IserveU on your own install or install Laravel Homestead (A vagrant box).
+You can either run IserveU on your own install or install using one of the Laravel methods either a [PHP server](https://laravel.com/docs/5.4/valet) or a [Vagrant Box](https://laravel.com/docs/5.4/homestead).
 
-### Own Software Route
+### Route 1: Own Software Route
 
-Ensure you have:
+This is the way you should go if you own a mac/linux machine or are deploying to a webserver.
 
-- Ubuntu 16.04
-- Git
+- GIT
 - PHP 7.0
-- Nginx
-- MySQL/MariaDB/Postgres
+- Nginx (Setup [Laravel Valet](https://laravel.com/docs/5.4/valet) if you're a Mac. It's pretty sweet)
+- MySQL/MariaDB/Postgres (We recommend MySQL 5.7 because we have JSON column datatypes)
 - Composer
-- Node (With PM2, Bower, Grunt, and Gulp)
-- Redis
+- Node 7 (With PM2, Bower and Gulp)
+- Redis (Not required)
 
+### Route 2: Homestead 
 
-### Homestead Route
+The is the way you should go if you have a windows machine or want to recreate the environment on a typical server.
 
-Follow the [official documentation](http://laravel.com/docs/5.3/homestead) to get Homestead running on your local computer. 
+Follow the [official documentation](http://laravel.com/docs/5.4/homestead) to get Homestead running on your local computer. 
 
 ![](https://github.com/iserveu/iserveu/wiki/images/homestead-clone.png)
 
