@@ -102,7 +102,7 @@ Run steps in "Usually Works"
 #Front End Specific
 
 ## Protractor Setup
-* copy `protractor.config.js.exmple` to `protractor.config.js`
+* copy `protractor.config.js.example` to `protractor.config.js`
 * open `protractor.config.js` and change the `baseUrl` value to your local testing url
 * install protractor globally on your vagrant `$ npm install -g protractor`
 * install the [latest version of node](https://nodejs.org/en/download/current/) it needs to be 7+
@@ -116,7 +116,7 @@ On Mac
 [Java SDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 ## Update Webdriver
-This pulls in dependencies for protractor that you may not have (selenium)
+This pulls in dependencies for protractor that you may not have (selenium) so you don't have to install selenium by itself
 * `sudo webdriver-manager update`
 
 ## Installing Chrome on your vagrant
@@ -125,13 +125,15 @@ This pulls in dependencies for protractor that you may not have (selenium)
 * update your package list `$ sudo apt-get update`
 * install google-chrome `$ sudo apt-get install google-chrome-stable`
 
-## Install the X Virtual FrameBuffer (Virtual GUI)
+## Running The tests
+* `protractor protractor.conf.js`
+
+# Setting Up X Virtual FrameBuffer (A Virtual GUI)
+
+If you want to setup protractor to run on a machine with no window (For CI Testing or if you are running the site off 
 * `$ sudo apt-get install xvfb`
 * start it in background `$ Xvfb :10 -screen 0 1920x1080x24 -ac &`
 * set the display for your session `export DISPLAY=:10`
-
-## Running The tests
-* `protractor protractor.conf.js`
 
 ## Common Errors
 ### Error Code `105`
