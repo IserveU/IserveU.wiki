@@ -12,4 +12,4 @@ In order to keeps things focused here are issues that we'll look at adding:
 - Unique hash attached to email vote icons/links that take you to log your vote when you click it
 - Voting for verified/unverified users showing in 2 different bars
 - Group/self verification (3 vouching for one person) and the ability to report a fake account (The accounts created this way must be public). If someone vouches for someone who is not legit they lose the ability to vouch.
-- Timezone support on datetime fields for visitors
+- Local timezone support on datetime fields for visitors using MomentJS
