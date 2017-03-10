@@ -2,13 +2,13 @@
 This is a checklist of things to check and do before launching a version of IserveU.
 
 ***
-Email tests;
+## Email Tests
 * Check creating a user and receiving an email
 * Check resetting a password
 * Check default preferences
 
 ***
-## Email
+## Welcome Emails
 * upload the email csv to `storage/app/`.
 * rename it to `nationbuilder.csv`.
 * run `$ php artisan migrate:csv`.
