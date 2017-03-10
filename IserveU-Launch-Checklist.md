@@ -1,6 +1,11 @@
 # IserveU Launch Checklist
 This is a checklist of things to check and do before launching a version of IserveU.
 
+***
+Email tests;
+* Check creating a user and receiving an email
+* Check resetting a password
+* Check default preferences
 
 ***
 ## Email
