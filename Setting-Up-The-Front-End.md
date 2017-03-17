@@ -46,23 +46,5 @@ We've found that node's modules can be quite resource intensive and has a hard t
 Now, simply run
 
 ```
-$ gulp
+$ npm run dev
 ```
-
-## Problems With Front End Scripts
-
-
-### Node SASS Error
-
-You may run into a `node-sass` error on the gulp stage of the script. 
-
-![](https://github.com/iserveu/iserveu/wiki/images/node-sass.png)
-
-To fix this run the recommended command `npm rebuild node-sass --no-bin-links` and it should fix your problem. Otherwise you can update your package.json from the master branch and delete your node_modules, and re-run `npm install`.
-
-![](https://github.com/iserveu/iserveu/wiki/images/node-sass-fix.png)
-
-
-### Gulp Hanging
-
-If you happen to want be able to run gulp and your typescript compiler off of your local machine, just follow the same steps above. Running gulp and typescript on your local machine I find is a lot quicker than in your virtual machine. I recommend doing this if your running OSX or Linux and can easily run node packages from your bash/terminal (depending on what OS you are using). 
