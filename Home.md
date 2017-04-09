@@ -1,6 +1,6 @@
 Welcome to the IserveU wiki!
 
-#Installation
+# Installation
 [Setting Up Your Server](https://github.com/IserveU/IserveU/wiki/Setting-up-Your-Server)
 
 [Setting Up The Backend](https://github.com/IserveU/IserveU/wiki/Setting-Up-The-Back-End)
