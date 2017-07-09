@@ -1,4 +1,4 @@
-These settings are changed in the .env file in the site root:
+These settings are changed in the .env file in the site root. You can also change settings in the config/ file.
 
 ```
 APP_ENV=local
