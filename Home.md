@@ -13,5 +13,10 @@ If you can't get it installed considering donating to IserveU and we'll do it fo
 
 # Configuration
 
-[Server Side Configuration](https://github.com/IserveU/IserveU/wiki/Server-Side-Configuration)
-[Client Side Configuration](https://github.com/IserveU/IserveU/wiki/Site-Admin-Configuration)
+IserveU is setup to work for all sorts of organizations
+
+[Server Configuration](https://github.com/IserveU/IserveU/wiki/Server-Side-Configuration) - Configuration for the site that only the systems administrator can change 
+
+[Admin Configuration](https://github.com/IserveU/IserveU/wiki/Site-Admin-Configuration) - Configuration for the site admin users
+
+[User Preferences](https://github.com/IserveU/IserveU/wiki/Site-Admin-Configuration) - Configuration for each site user
