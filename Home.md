@@ -13,7 +13,7 @@ If you can't get it installed considering donating to IserveU and we'll do it fo
 
 # Configuration
 
-IserveU is setup to work for all sorts of organizations
+IserveU is setup to work for all sorts of organizational permissions structures
 
 [Server Configuration](https://github.com/IserveU/IserveU/wiki/Server-Side-Configuration) - Configuration for the site that only the systems administrator can change 
 
