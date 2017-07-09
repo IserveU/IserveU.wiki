@@ -19,4 +19,4 @@ IserveU is setup to work for all sorts of organizations
 
 [Admin Configuration](https://github.com/IserveU/IserveU/wiki/Site-Admin-Configuration) - Configuration for the site admin users
 
-[User Preferences](https://github.com/IserveU/IserveU/wiki/Site-Admin-Configuration) - Configuration for each site user
+[User Preferences](https://github.com/IserveU/IserveU/wiki/User-Preferences) - Configuration for each site user
