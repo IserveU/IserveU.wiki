@@ -10,3 +10,7 @@ Welcome to the IserveU wiki!
 [Daily Routine](https://github.com/IserveU/IserveU/wiki/Daily-Routine)
 
 If you can't get it installed considering donating to IserveU and we'll do it for you.
+
+# Configuration
+
+[Configuration](https://github.com/IserveU/IserveU/wiki/Configuration)
