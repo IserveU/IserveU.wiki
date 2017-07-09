@@ -13,4 +13,5 @@ If you can't get it installed considering donating to IserveU and we'll do it fo
 
 # Configuration
 
-[Configuration](https://github.com/IserveU/IserveU/wiki/Configuration)
+[Server Side Configuration](https://github.com/IserveU/IserveU/wiki/Server-Side-Configuration)
+[Client Side Configuration](https://github.com/IserveU/IserveU/wiki/Site-Admin-Configuration)
