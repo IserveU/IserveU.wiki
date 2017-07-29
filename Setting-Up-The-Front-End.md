@@ -4,11 +4,10 @@ Let's set up the Javascript dependencies on our local environment. Node and its 
 
 ## Mac/Linux Host
 
-On mac/linux we use a tool called yarn which is a smarter package manager.
+On mac/linux we use the built in NPM package manager.
 
 ```
-$ sudo npm install yarn -g
-$ yarn
+$ npm install
 ```
 
 ## On Windows Host
